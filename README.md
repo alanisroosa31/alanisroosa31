@@ -1,16 +1,37 @@
-## Hi there 👋
+# Oii, eu sou a Alanis 🖤
 
-<!--
-**alanisroosa31/alanisroosa31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas - Unicid
+💻 Apaixonada por tecnologia  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+- 📚 Atualmente me aprofundando na área de Backend
+- 🌱 Aprendendo mais sobre automação e análise de dados
+- 🎯 Objetivo: crescer na área de tecnologia, criar projetos criativos, auxiliar em resoluções de problemas  
+
+---
+
+## 💻 Tecnologias que uso
+
+- Python 🐍  
+- Pandas 📊  
+- Git e GitHub 🌿  
+- Sql
+- JavaScript
+- Mapeamento de processos - BPMN
+---
+
+## 📈 Em evolução
+
+💡 Estou sempre aprendendo coisas novas e melhorando minhas habilidades!  
+
+---
+
+## 💌 Vamos nos conectar?
+
+- 💼 LinkedIn: (www.linkedin.com/in/alanis-silva-347892253)
+- 📧 Email: (alanisroosa31@gmail.com)
+
+---
+
+Obrigada por visitar meu perfil!
