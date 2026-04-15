@@ -13,6 +13,7 @@
 
 ## 💻 Tecnologias que uso
 
+- APIs Rest
 - Python 🐍  
 - Pandas 📊  
 - Git e GitHub 🌿  
