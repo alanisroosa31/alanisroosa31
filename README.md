@@ -1,31 +1,24 @@
 # Oii, eu sou a Alanis 🖤
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas - Unicid
-💻 Apaixonada por tecnologia  
 
 
 ## 🚀 Sobre mim
-- 📚 Atualmente me aprofundando na área de Backend
-- 🌱 Aprendendo mais sobre automação e análise de dados
-- 🎯 Objetivo: crescer na área de tecnologia, criar projetos criativos, auxiliar em resoluções de problemas  
+- Atualmente me aprofundando na área de Backend
+- Aprendendo mais sobre automações, APIs, SQL e análise de dados
+- Objetivo: crescer na área de tecnologia, criar projetos criativos, auxiliar em resoluções de problemas  
 
 ---
 
 ## 💻 Tecnologias que uso
 
 - APIs Rest
-- Python 🐍  
-- Pandas 📊  
-- Git e GitHub 🌿  
+- Python 
+- Git e GitHub  
 - Sql
 - JavaScript
 - Mapeamento de processos - BPMN
 ---
-
-## 📈 Em evolução
-
-💡 Estou sempre aprendendo coisas novas e melhorando minhas habilidades!  
-
 ---
 
 ## 💌 Vamos nos conectar?
